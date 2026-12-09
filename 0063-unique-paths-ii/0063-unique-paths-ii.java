@@ -7,7 +7,8 @@ class Solution {
             list.add(new ArrayList<>(Collections.nCopies(col,-1)));
         }
         // return mem(row-1,col-1,obstacleGrid,list);
-        return tab(list,obstacleGrid);
+        // return tab(list,obstacleGrid);
+        return spaceOp(obstacleGrid);
     }
 
     static int mem(int row,int col,int[][] obstacleGrid,ArrayList<ArrayList<Integer>> list){
@@ -45,5 +46,33 @@ class Solution {
             }
         }
         return list.get(row-1).get(col-1);
+    }
+
+    public int spaceOp(int[][] obstacleGrid){
+        int n=obstacleGrid.length;
+        int m=obstacleGrid[0].length;
+        ArrayList<Integer> prev =new ArrayList<>(Collections.nCopies(m,0));
+        for(int i=0;i<n;i++){
+            ArrayList<Integer> cur=new ArrayList<>(Collections.nCopies(m,0));
+            for(int j=0;j<m;j++){
+                if(obstacleGrid[i][j]==1){
+                    cur.set(j,0);
+                }else if(i==0 && j==0){
+                    cur.set(j,1);
+                }else{
+                    int up=0;
+                    int left=0;
+                    if(i>0){
+                        up=prev.get(j);
+                    }
+                    if(j>0){
+                        left=cur.get(j-1);
+                    }
+                    cur.set(j,left+up);
+                }
+            }
+            prev=cur; 
+        }
+        return prev.get(m-1);
     }
 }

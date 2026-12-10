@@ -56,6 +56,7 @@ My LeetCode solutions in Java.
 | [0931-minimum-falling-path-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1020-number-of-enclaves) |
+| [1049-last-stone-weight-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1049-last-stone-weight-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1389-create-target-array-in-the-given-order) |
@@ -298,6 +299,7 @@ My LeetCode solutions in Java.
 | [0542-01-matrix](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0931-minimum-falling-path-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1463-cherry-pickup-ii) |
@@ -587,6 +589,7 @@ My LeetCode solutions in Java.
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -612,4 +615,5 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->

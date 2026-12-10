@@ -1,6 +1,8 @@
 class Solution {
     public int fib(int n) {
-        return func(n);
+        ArrayList<Integer> dp=new ArrayList<>(Collections.nCopies(n+1,-1));
+        // return func(n);
+        return mem(n,dp);
     }
 
     public int func(int n){

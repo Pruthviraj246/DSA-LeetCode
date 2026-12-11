@@ -36,6 +36,7 @@ My LeetCode solutions in Java.
 | [0268-missing-number](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0416-partition-equal-subset-sum) |
@@ -291,6 +292,7 @@ My LeetCode solutions in Java.
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0509-fibonacci-number) |
@@ -478,6 +480,7 @@ My LeetCode solutions in Java.
 | [0200-number-of-islands](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
@@ -587,12 +590,14 @@ My LeetCode solutions in Java.
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0518-coin-change-ii) |
 ## Longest Common Subsequence
 |  |

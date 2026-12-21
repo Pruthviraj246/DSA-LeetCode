@@ -22,14 +22,6 @@ class Solution {
             row--;
             col--;
         }
-        //left-down
-        // int row=i;
-        // int col=j;
-        // while(row>0 && col>0 && row<n && col<n){
-        //     if(ans.get(row).get(col)=='Q') return false;
-        //     row++;
-        //     col--;
-        // }
         //right-up
         row=i-1;
         col=j+1;
@@ -38,14 +30,6 @@ class Solution {
             row--;
             col++;
         }
-        //right-down
-        // int row=i;
-        // int col=j;
-        // while(row>0 && col>0 && row<n && col<n){
-        //     if(ans.get(row).get(col)=='Q') return false;
-        //     row++;
-        //     col++;
-        // }
         return true;
     }
 

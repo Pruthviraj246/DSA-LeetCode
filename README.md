@@ -15,6 +15,7 @@ My LeetCode solutions in Java.
 | [0039-combination-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0063-unique-paths-ii) |
@@ -520,6 +521,7 @@ My LeetCode solutions in Java.
 | [0039-combination-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0078-subsets) |
 ## Union-Find
 |  |
@@ -634,4 +636,8 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0075-sort-colors) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->

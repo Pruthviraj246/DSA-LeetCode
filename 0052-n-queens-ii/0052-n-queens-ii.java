@@ -4,7 +4,7 @@ class Solution {
         for(int i=0;i<n;i++){
             Arrays.fill(board[i],'.');
         }
-        int ans=queen(0,n,board);
+        int ans=queen(0,n,board,0);
         return ans;
     }
 
@@ -32,15 +32,14 @@ class Solution {
         return true;
     }
 
-    public int queen(int i,int n,char[][] board){
+    public int queen(int i,int n,char[][] board,int ans){
         if(i>=n){
-            return 1;
+            return ans+1;
         }
-        int ans=0;
         for(int k=0;k<board[0].length;k++){
             if(isSafe(i,k,n,board)){
                 board[i][k]='Q';
-                ans+=queen(i+1,n,board);
+                ans=queen(i+1,n,board,ans);
                 board[i][k]='.';
             }
         }

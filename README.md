@@ -522,6 +522,7 @@ My LeetCode solutions in Java.
 | [0040-combination-sum-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0078-subsets) |
 ## Union-Find
 |  |
@@ -640,4 +641,5 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->

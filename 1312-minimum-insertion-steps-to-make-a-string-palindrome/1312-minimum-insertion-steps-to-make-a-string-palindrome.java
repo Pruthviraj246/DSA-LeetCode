@@ -27,11 +27,6 @@ class Solution {
     }
 
     public String rev(String s){
-        String k="";
-        for(int i=s.length()-1;i>=0;i--){
-            char p=s.charAt(i);
-            k+=p;
-        }
-        return k;
+        return new StringBuilder(s).reverse().toString();
     }
 }

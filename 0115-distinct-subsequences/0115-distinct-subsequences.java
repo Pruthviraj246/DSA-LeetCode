@@ -8,7 +8,7 @@ class Solution {
         // }
         // return func(s,t,n-1,m-1);
         // return mem(s,t,n-1,m-1,dp);
-        return tab(s,t);
+        return space(s,t);
     }
 
     public int func(String s,String t,int i,int j){
@@ -30,6 +30,29 @@ class Solution {
         }
         dp[i][j]=mem(s,t,i-1,j,dp);
         return dp[i][j];
+    }
+
+    public int space(String s, String t){
+        int n=s.length();
+        int m=t.length();
+        int[] prev=new int[m+1];
+        prev[0]=1;
+        for(int j=1;j<=m;j++){
+            prev[j]=0;
+        }
+        for(int i=1;i<=n;i++){
+            int[] cur=new int[m+1];
+            cur[0]=1;
+            for(int j=1;j<=m;j++){
+                if(s.charAt(i-1)==t.charAt(j-1)){
+                    cur[j]=prev[j-1]+prev[j];
+                }else{
+                    cur[j]=prev[j];
+                }
+            }
+            prev=cur;
+        }
+        return prev[m];
     }
 
     public int tab(String s, String t){

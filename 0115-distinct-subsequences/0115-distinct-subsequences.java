@@ -1,11 +1,11 @@
 class Solution {
     public int numDistinct(String s, String t) {
-        int n=s.length();
-        int m=t.length();
-        int[][] dp=new int[n][m];
-        for(int i=0;i<n;i++){
-            Arrays.fill(dp[i],-1);
-        }
+        // int n=s.length();
+        // int m=t.length();
+        // int[][] dp=new int[n][m];
+        // for(int i=0;i<n;i++){
+        //     Arrays.fill(dp[i],-1);
+        // }
         // return func(s,t,n-1,m-1);
         // return mem(s,t,n-1,m-1,dp);
         return tab(s,t);

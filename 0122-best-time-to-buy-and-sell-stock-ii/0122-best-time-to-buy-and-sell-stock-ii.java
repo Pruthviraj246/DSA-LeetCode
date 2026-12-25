@@ -1,14 +1,26 @@
 class Solution {
+    // public int maxProfit(int[] prices) {
+    //     // int n=prices.length;
+    //     // int[][] dp=new int[n][2];
+    //     // for(int i=0;i<n;i++){
+    //     //     Arrays.fill(dp[i],-1);
+    //     // }
+    //     // return func(prices,0,1);
+    //     // return mem(prices,0,1,dp);
+    //     // return tab(prices);
+    //     return space(prices);
+    // }
+
     public int maxProfit(int[] prices) {
-        // int n=prices.length;
-        // int[][] dp=new int[n][2];
-        // for(int i=0;i<n;i++){
-        //     Arrays.fill(dp[i],-1);
-        // }
-        // return func(prices,0,1);
-        // return mem(prices,0,1,dp);
-        // return tab(prices);
-        return space(prices);
+        int profit=0;
+
+        for(int i=1; i<prices.length; i++){
+            if(prices[i]>prices[i-1]){
+                profit+=prices[i]-prices[i-1];
+
+            }
+        }
+        return profit;
     }
 
     public int func(int[] prices,int i,int buy){

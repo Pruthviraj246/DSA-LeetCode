@@ -1,10 +1,10 @@
 class Solution {
     public int lengthOfLIS(int[] nums) {
-        int n=nums.length;
-        int[][] dp=new int[n][n+1];
-        for(int i=0;i<n;i++){
-            Arrays.fill(dp[i],-1);
-        }
+        // int n=nums.length;
+        // int[][] dp=new int[n][n+1];
+        // for(int i=0;i<n;i++){
+        //     Arrays.fill(dp[i],-1);
+        // }
         // return func(nums,0,-1);
         // return mem(nums,0,-1,dp);
         return space(nums);

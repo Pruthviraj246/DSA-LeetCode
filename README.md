@@ -14,6 +14,7 @@ My LeetCode solutions in Java.
 | [0035-search-insert-position](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0054-spiral-matrix) |
@@ -245,6 +246,7 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0125-valid-palindrome) |
@@ -294,6 +296,7 @@ My LeetCode solutions in Java.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0063-unique-paths-ii) |
@@ -384,6 +387,7 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -421,6 +425,7 @@ My LeetCode solutions in Java.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0503-next-greater-element-ii) |
 ## Tree

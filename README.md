@@ -67,6 +67,7 @@ My LeetCode solutions in Java.
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1389-create-target-array-in-the-given-order) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1463-cherry-pickup-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -93,6 +94,7 @@ My LeetCode solutions in Java.
 ## Prefix Sum
 |  |
 | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Matrix
@@ -668,4 +670,8 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0300-longest-increasing-subsequence) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->

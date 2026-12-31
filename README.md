@@ -195,6 +195,7 @@ My LeetCode solutions in Java.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0115-distinct-subsequences) |
@@ -300,6 +301,7 @@ My LeetCode solutions in Java.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0062-unique-paths) |
@@ -418,6 +420,7 @@ My LeetCode solutions in Java.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
 |  |
@@ -543,6 +546,7 @@ My LeetCode solutions in Java.
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Pruthviraj246/DSA-LeetCode/tree/master/0046-permutations) |
